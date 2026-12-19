@@ -52,6 +52,8 @@ mod st_ispolygoncw;
 mod st_knn;
 mod st_line_interpolate_point;
 mod st_linesubstring;
+mod st_locate_along;
+mod st_locate_between;
 mod st_longest_line;
 mod st_makeenvelope;
 mod st_makeline;

@@ -44,6 +44,7 @@ pub fn scalar_kernels() -> Vec<(&'static str, Vec<ScalarKernelRef>)> {
         "st_asgeojson" => crate::st_asgeojson::st_asgeojson_impl,
         "st_buffer" => crate::st_buffer::st_buffer_impl,
         "st_centroid" => crate::st_centroid::st_centroid_impl,
+        "st_cpawithin" => crate::st_cpawithin::st_cpawithin_impl,
         "st_distance" => crate::st_distance::st_distance_impl,
         "st_dwithin" => crate::st_dwithin::st_dwithin_impl,
         "st_intersects" => crate::st_intersects::st_intersects_impl,
